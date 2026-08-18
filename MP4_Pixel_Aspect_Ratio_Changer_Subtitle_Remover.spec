@@ -9,7 +9,7 @@ except NameError:
     spec_dir = os.getcwd()
 
 a = Analysis(
-    ['Pixel_Aspect_Ratio_Changer_Subtitle_Remover.py'],
+    ['MP4_Pixel_Aspect_Ratio_Changer_Subtitle_Remover.py'],
     pathex=[spec_dir],
     binaries=[
         ('mp4box.exe', '.'),
@@ -52,7 +52,7 @@ exe = EXE(
     a.zipfiles,
     a.datas,
     [],
-    name='Pixel Aspect Ratio Changer + Subtitle Remover',
+    name='MP4 Pixel Aspect Ratio Changer + Subtitle Remover',
     debug=False,
     bootloader_ignore_signals=False,
     strip=False,
@@ -60,7 +60,7 @@ exe = EXE(
     upx_exclude=[],
     runtime_tmpdir=None,
     console=False,
-    disable_window=False,
+    disable_window=True,
     icon=None,
     uac_admin=False,
 )

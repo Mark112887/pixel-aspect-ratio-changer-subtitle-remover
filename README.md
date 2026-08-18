@@ -55,7 +55,7 @@ When Videos Are Recorded With Non-Square Pixels (Common In Dashcams, Security Ca
 cd PAR_Tools
 
 # Build The Standalone Executable
-pyinstaller Pixel_Aspect_Ratio_Changer_Subtitle_Remover.spec
+pyinstaller MP4_Pixel_Aspect_Ratio_Changer_Subtitle_Remover.spec
 
 # The Exe Lands In Dist/
 .\dist\Pixel Aspect Ratio Changer + Subtitle Remover.exe
