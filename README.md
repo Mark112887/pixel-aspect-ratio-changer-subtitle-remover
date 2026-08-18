@@ -8,9 +8,9 @@ A simple Windows tool for fixing the pixel aspect ratio of MP4 videos and option
 
 ## What It Does
 
-Videos from dashcams, security cameras, or older devices often have pixel dimensions that don't match how they're supposed to look. On modern screens, the video might appear stretched sideways or squashed vertically. This tool fixes that by writing the correct aspect ratio into your MP4 files — it doesn't touch the actual video content, so there's zero quality loss and no waiting around for rendering.
+This application lets you set the display aspect ratio of an MP4 file to the aspect ratio of your display by intelligently calculating the correct pixel aspect ratio and embedding that information into the MP4 file itself. You can stretch a video to fill the entire frame — removing those annoying black bars that crop up when a video's resolution doesn't align with your monitor's native ratio. (This only works if the black bars aren't hardcoded into the video itself.)
 
-It can also strip out embedded subtitles in the same pass if you want a clean file.
+It can also strip out embedded subtitles in the same pass, so you get exactly the file you want every time.
 
 ## Features
 
